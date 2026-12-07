@@ -1,0 +1,6 @@
+{
+  "name": "APK MULTI SERVICE",
+  "description": "Impressora Térmica 58mm Offline - Imprime qualquer informação",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

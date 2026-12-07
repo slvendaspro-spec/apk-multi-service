@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#000000"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="#0A0E0C" stroke="#1F2B25" stroke-width="4"/>
+  <!-- Printer body -->
+  <rect x="116" y="192" width="280" height="148" rx="22" fill="#151C18" stroke="#00FF88" stroke-width="10"/>
+  <!-- Top paper slot & receipt -->
+  <path d="M168 88 H344 V192 H168 Z" fill="#F4F7F5"/>
+  <rect x="192" y="118" width="128" height="12" rx="4" fill="#0A0E0C"/>
+  <rect x="192" y="144" width="96" height="10" rx="4" fill="#4B5B53"/>
+  <!-- Bottom receipt roll emerging -->
+  <path d="M168 308 H344 V412 L322 396 L300 412 L278 396 L256 412 L234 396 L212 412 L190 396 L168 412 Z" fill="#FFFFFF"/>
+  <rect x="192" y="332" width="128" height="12" rx="4" fill="#0A0E0C"/>
+  <rect x="192" y="358" width="84" height="10" rx="4" fill="#00C86B"/>
+  <!-- Printer status indicator & feed button -->
+  <circle cx="352" cy="240" r="12" fill="#00FF88"/>
+  <rect x="152" y="232" width="144" height="16" rx="8" fill="#232E28"/>
+</svg>
